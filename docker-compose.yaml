@@ -1,0 +1,10 @@
+services:
+  websocket:
+    container_name: websocket
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: always
+    ports:
+      - 1080:1080
+
